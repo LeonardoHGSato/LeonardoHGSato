@@ -1,4 +1,4 @@
-<h1 align="center">Olá, meu nome é [Leonardo Sato]!</h1>
+<h1 align="center">Olá, meu nome é Leonardo Sato!</h1>
 
 ---
 
