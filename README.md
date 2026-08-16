@@ -1,14 +1,10 @@
-## Leonardo Sato
-<h1 align="center">Olá, meu nome é [SEU NOME AQUI]!</h1>
-<p align="center"><strong>Graduando em Ciência da Computação</strong></p>
+<h1 align="center">Olá, meu nome é [Leonardo Sato]!</h1>
 
 ---
 
-## Minha trajetória
-
 Sou estudante de **Ciência da Computação** pela **Universidade Tecnológica Federal do Paraná (UTFPR)**. Atuo como monitor da disciplina de Arquitetura de Computadores, além de desenvolver projetos próprios para aprofundar conhecimentos em desenvolvimento web e sistemas em tempo real.
 
-No desenvolvimento de software, tenho experiência com o ecossistema Java/Spring Boot no backend e React/Next.js no frontend, além de estar aprofundando estudos em TypeScript e comunicação em tempo real (WebSocket/WebRTC) em projetos pessoais.
+No desenvolvimento de software, tenho experiência com o ecossistema Java/Spring Boot no backend, além de estar aprofundando estudos em python e comunicação em tempo real (WebSocket/WebRTC) em projetos pessoais.
 
 ---
 
